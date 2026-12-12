@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:29:45.199Z",
+  "generatedAt": "2026-12-12T22:10:24.495Z",
   "repos": {
     "odevine/edh-tracker": {
       "description": "Deck and match management tool for MtG Commander pods",
@@ -15,8 +15,8 @@
     "odevine/personal-website": {
       "description": null,
       "language": "TypeScript",
-      "pushedAt": "2026-12-10T22:42:35Z",
-      "sizeKb": 3028,
+      "pushedAt": "2026-12-11T23:29:46Z",
+      "sizeKb": 3029,
       "stars": 1,
       "url": "https://github.com/odevine/personal-website",
       "defaultBranch": "main",
